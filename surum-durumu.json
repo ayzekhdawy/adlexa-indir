@@ -1,0 +1,48 @@
+{
+  "sema": 1,
+  "surumler": [
+    {
+      "surum": "0.3.0",
+      "tarih": "2027-01-01",
+      "ozet": "Yeni arayüz. Dosyalar, evrak ve asistan tek pencerede; Word ve PDF düzenleme uygulamanın içinde. Kasa parolası kalktı, Adlexa hesabınızla girersiniz. Belgeler artık şifrelenmeden, Windows hesabınızın klasöründe durur.",
+      "bolumler": [
+        {
+          "baslik": "Yeni arayüz",
+          "maddeler": [
+            "Açılışta Bugün ekranı: yaklaşan süreler ve son çalıştığınız dosyalar.",
+            "Dosyada evrak, belge ve notlar yan yana durur. Belge yeni sayfa açmadan dosyanın içinde açılır.",
+            "Belgenin içinde Ctrl+F ile, dosyanın bütün evrakında tek aramayla bulursunuz.",
+            "Uygulamayı yeniden açtığınızda kaldığınız yerden sürer.",
+            "Ctrl+K ile dosya, belge ve komut arayabilirsiniz."
+          ]
+        },
+        {
+          "baslik": "Belgeler",
+          "maddeler": [
+            "Adlexa Word ile .docx belgeleri düzenlenir, Türkçe yazım denetlenir.",
+            "Adlexa PDF ile not ve imza eklenir, metin karartılır, dosyalar birleştirilir ve bölünür.",
+            "PDF'e eklenen yazı, not ve kaşede Türkçe harfler doğru basılır; kaşede adınız ve saat yazar.",
+            "Taranmış PDF'lerde Türkçe harfler ve bitişik sözcükler doğru okunur; aramada bulunur."
+          ]
+        },
+        {
+          "baslik": "Hesap ve saklama",
+          "maddeler": [
+            "Kasa parolası kalktı; Adlexa hesabınızla girersiniz.",
+            "Eski belgeleriniz ilk girişte yeni düzene kopyalanır, eskisi silinmez.",
+            "Belgeler Windows hesabınızın klasöründe durur ve ayrıca şifrelenmez. Yedek dosyası parolayla korunur."
+          ]
+        },
+        {
+          "baslik": "Güncellemeler",
+          "maddeler": [
+            "Yeni sürümü Ayarlar > Güncellemeler'den istediğiniz an denetleyebilirsiniz.",
+            "Kurulumdan önce kaydedilmemiş belgeniz varsa uygulama size sorar."
+          ]
+        }
+      ]
+    }
+  ],
+  "kapali": [],
+  "duyuru": null
+}
